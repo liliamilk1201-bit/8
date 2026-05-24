@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang='uk'>
+<head>
+<meta charset='UTF-8'>
+<title>Порівняння сортувань</title>
+<style>
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f4f7f6; color: #333; padding: 40px; }
+h1, h2 { text-align: center; color: #2c3e50; }
+table { width: 100%; border-collapse: collapse; background: white; box-shadow: 0 5px 15px rgba(0,0,0,0.1); margin: 30px 0; }
+th, td {padding: 15px; text-align: center; border-bottom: 1px solid #eee; }
+th { background: #6ab45c; color: white; }
+tr:hover { background: #f9f9f9; }
+.conclusions { background: white; padding: 25px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+</style>
+</head>
+<body>
+<h1>Порівняння алгоритмів сортування</h1>
+<h2>Виконала: Репчинська Лілія</h2>
+<table>
+<thead>
+<tr><th>Назва алгоритму</th><th>Довжина масиву</th><th>Стан</th><th>Порівняння</th><th>Перестановки</th></tr>
+</thead>
+<tbody>
+<tr><td>Bubble Sort</td><td>100</td><td>Випадковий</td><td>4950</td><td>2735</td></tr>
+<tr><td>Bubble Sort</td><td>100</td><td>Відсортований</td><td>4950</td><td>0</td></tr>
+<tr><td>Bubble Sort</td><td>100</td><td>Зворотний</td><td>4950</td><td>4948</td></tr>
+<tr><td>Insertion Sort</td><td>100</td><td>Випадковий</td><td>2831</td><td>2834</td></tr>
+<tr><td>Insertion Sort</td><td>100</td><td>Відсортований</td><td>99</td><td>99</td></tr>
+<tr><td>Insertion Sort</td><td>100</td><td>Зворотний</td><td>4950</td><td>5047</td></tr>
+<tr><td>Bubble Sort</td><td>1000</td><td>Випадковий</td><td>499500</td><td>244518</td></tr>
+<tr><td>Bubble Sort</td><td>1000</td><td>Відсортований</td><td>499500</td><td>0</td></tr>
+<tr><td>Bubble Sort</td><td>1000</td><td>Зворотний</td><td>499500</td><td>499450</td></tr>
+<tr><td>Insertion Sort</td><td>1000</td><td>Випадковий</td><td>245506</td><td>245517</td></tr>
+<tr><td>Insertion Sort</td><td>1000</td><td>Відсортований</td><td>999</td><td>999</td></tr>
+<tr><td>Insertion Sort</td><td>1000</td><td>Зворотний</td><td>499498</td><td>500449</td></tr>
+<tr><td>Bubble Sort</td><td>5000</td><td>Випадковий</td><td>12497500</td><td>6237833</td></tr>
+<tr><td>Bubble Sort</td><td>5000</td><td>Відсортований</td><td>12497500</td><td>0</td></tr>
+<tr><td>Bubble Sort</td><td>5000</td><td>Зворотний</td><td>12497500</td><td>12496188</td></tr>
+<tr><td>Insertion Sort</td><td>5000</td><td>Випадковий</td><td>6242827</td><td>6242832</td></tr>
+<tr><td>Insertion Sort</td><td>5000</td><td>Відсортований</td><td>4999</td><td>4999</td></tr>
+<tr><td>Insertion Sort</td><td>5000</td><td>Зворотний</td><td>12497293</td><td>12501187</td></tr>
+</tbody>
+</table>
+<div class='conclusions'>
+<h3>Висновки:</h3>
+<ul>
+<li>Сортування вставками працює ефективніше для вже відсортованих або частково відсортованих масивів.</li>
+<li>Бульбашкове сортування виконує багато зайвих порівнянь навіть на ідеальних даних.</li>
+<li> Для масиву, відсортованого у зворотному порядку, обидва алгоритми працюють повільніше, але сортування вставками потребує меньше операцій. </li>
+</ul>
+</div>
+</body>
+</html>
